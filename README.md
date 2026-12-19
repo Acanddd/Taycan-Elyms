@@ -34,7 +34,7 @@ Give your Taycan a custom Elyms livery.
 
 ## 社区与反馈 / Community
 
-**QQ 群 / QQ Group**　`1101685829`　·　[GitHub · acan](https://github.com/Acanddd)
+**QQ 群 / QQ Group**　`1101685829`　·　[Discord](https://discord.gg/4UDNPykQBQ)　·　[GitHub · acan](https://github.com/Acanddd)
 
 [在 GameBanana 留言 / Comment on GameBanana](https://gamebanana.com/mods/737088) · 请附区服、游戏版本、包名及复现步骤。  
 Include your region, game version, ZIP name and steps to reproduce.
