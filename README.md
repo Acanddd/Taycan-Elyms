@@ -1,25 +1,25 @@
-[![Taycan Elyms Livery](./cover.svg)](https://gamebanana.com/mods/737088)
+[![Taycan Elyms Livery](./acan-skyline.svg)](https://gamebanana.com/mods/737088)
 
-# [Taycan Elyms Livery | 曳尔沐涂装](https://gamebanana.com/mods/737088)
+## [Taycan Elyms Livery | 曳尔沐涂装](https://gamebanana.com/mods/737088)
 
-[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+**[↓ 下载 / Download · 1.4](https://github.com/Acanddd/Taycan-Elyms/releases/download/v1.4/Taycan_Elyms_v1.4.zip)**　 ·　[GameBanana](https://gamebanana.com/mods/737088)　 ·　[发行说明 / Release notes](https://github.com/Acanddd/Taycan-Elyms/releases/tag/v1.4)
 
 [![Taycan Elyms Livery | 曳尔沐涂装](https://images.gamebanana.com/img/ss/mods/6aee1cc52e059.jpg)](https://gamebanana.com/mods/737088)
 
 为 Taycan 换上曳尔沐主题车衣。  
 Give your Taycan a custom Elyms livery.
 
-## 下载 / Downloads
+<details>
+<summary>文件名与校验 / Files and checksums</summary>
 
-| 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
+| 平台 / Platform | 版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
 | [GameBanana ↗](https://gamebanana.com/mods/737088) | 1.4 | `taycan_elyms_v14.zip` |
 | [GitHub ↗](https://github.com/Acanddd/Taycan-Elyms/releases/download/v1.4/Taycan_Elyms_v1.4.zip) | 1.4 | `Taycan_Elyms_v1.4.zip` |
 
-[发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/Taycan-Elyms/releases/tag/v1.4)
+[SHA-256](https://github.com/Acanddd/Taycan-Elyms/releases/download/v1.4/SHA256SUMS.txt) · [acan](https://gamebanana.com/members/6058547)
 
-按文件名选择附件。页面版本号可能与包名不同。  
-Match the filename above when the page version differs.
+</details>
 
 ## 安装 / Installation
 
