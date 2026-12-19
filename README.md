@@ -1,2 +1,41 @@
-# Taycan-Elyms
-曳尔沐涂装 · Give your Taycan a custom Elyms livery.
+![Taycan Elyms](./cover.svg)
+
+# 曳尔沐涂装 · Taycan Elyms
+
+为 Taycan 换上曳尔沐主题车衣。  
+Give your Taycan a custom Elyms livery.
+
+## 下载 / Downloads
+
+| 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
+| :--- | :--- | :--- |
+| [GameBanana ↗](https://gamebanana.com/dl/1940032) | 1.4 | `taycan_elyms_v14.zip` |
+| [GitHub ↗](https://github.com/Acanddd/Taycan-Elyms/releases/download/v1.4/Taycan_Elyms_v1.4.zip) | 1.4 | `Taycan_Elyms_v1.4.zip` |
+
+[发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/Taycan-Elyms/releases/tag/v1.4)
+
+按文件名选择附件。页面版本号可能与包名不同。  
+Match the filename above when the page version differs.
+
+## 安装 / Installation
+
+请只启用一款 Taycan 车衣。 / Enable one Taycan livery at a time.
+
+1. 退出游戏，停用本 Mod 的旧版。  
+   Close the game and disable previous versions of this mod.
+2. 确认已配置资源加载环境。解压玩家包，将配套的 `.pak`、`.utoc`、`.ucas` 一起放入 `HT/Content/Paks/~mods` 下的独立目录。  
+   With mod loading configured, extract the matching three files together into a dedicated folder under the path above.
+3. 卸载时仅移除该目录，保留共享加载器。  
+   To uninstall, remove only that folder. Keep shared loaders.
+
+## 反馈 / Feedback
+
+[在 GameBanana 留言 / Comment on GameBanana](https://gamebanana.com/mods/737088) · 请附区服、游戏版本、包名及复现步骤。  
+Include your region, game version, ZIP name and steps to reproduce.
+
+---
+
+**[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/NTE-Mods)**  
+[Ride Together](https://github.com/Acanddd/RideTogether) · [Draco](https://github.com/Acanddd/Draco-AllCharacters-Ride) · [Tinsley as Linko](https://github.com/Acanddd/Tinsley-As-Linko) · [Spyder Roof](https://github.com/Acanddd/918-Spyder-Roof)
+
+<sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
